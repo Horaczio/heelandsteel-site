@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy policy
 
 **Heel & Steel: Walking RPG**
-Last updated: 15 November 2026
+Last updated: 25 November 2026
 
 This policy explains what Heel & Steel keeps about you, why, who else handles it, and what you can do about it.
 
@@ -65,6 +65,12 @@ Apple Health data is never used for advertising or marketing, never sold, and ne
 - **Why:** to keep the game running, find bugs and stop abuse.
 - **Legal basis:** legitimate interest (Article 6(1)(f)).
 
+### Crash and error reports
+
+- **What:** when the app crashes or runs into an error, or the game server does, a report is sent to our error tracking: what went wrong and where in the code, the app version, and for the app the iPhone model and iOS version. We do not add your account, your hero's name, your IP address or any Apple Health data to it.
+- **Why:** to find and fix bugs, ideally before you have to tell us about them.
+- **Legal basis:** legitimate interest (Article 6(1)(f)).
+
 ### Notifications
 
 - **What:** if you allow notifications, your phone's push address (made by Apple, passed on by Expo) and which notifications you switched on in Settings.
@@ -91,6 +97,7 @@ We use a few companies to run the game. They handle data only on our instruction
 | Google | Sign in with Google | Google's own policy applies |
 | Expo (650 Industries, Inc.) | Building the app, delivering app updates and passing on push notifications | United States |
 | GitHub, Inc. | Hosting this website | United States |
+| Better Stack, Inc. | Crash and error reports | United States |
 
 Some of these companies are based in the United States. Where your data leaves the EU, the transfer is covered by the EU-US Data Privacy Framework or the European Commission's standard contractual clauses.
 
@@ -100,6 +107,7 @@ Some of these companies are based in the United States. Where your data leaves t
 - **Chat messages:** while the pub table exists. Deleting your account deletes your messages; a table's messages go when the table closes.
 - **Reports:** up to 12 months after they are handled, so repeated problems can be spotted.
 - **Server logs:** a few days, as the provider keeps them.
+- **Crash and error reports:** for a limited time, as the error tracking service keeps them.
 - **Backups:** the server's backups are kept for up to 7 days, so deleted data is fully gone within 7 days.
 
 ## Your rights
