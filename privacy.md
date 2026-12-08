@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy policy
 
 **Heel & Steel: Walking RPG**
-Last updated: 25 November 2026
+Last updated: 2 December 2026
 
 This policy explains what Heel & Steel keeps about you, why, who else handles it, and what you can do about it.
 
@@ -92,7 +92,7 @@ We use a few companies to run the game. They handle data only on our instruction
 
 | Who | What for | Where |
 |---|---|---|
-| Supabase Inc. | The game server and database | Servers in Frankfurt, Germany (EU) |
+| Supabase Inc. | The game server and database | Servers in Ireland (EU) |
 | Apple | The App Store, TestFlight, Sign in with Apple, notifications | Apple's own policy applies |
 | Google | Sign in with Google | Google's own policy applies |
 | Expo (650 Industries, Inc.) | Building the app, delivering app updates and passing on push notifications | United States |
@@ -121,13 +121,19 @@ You can, at any time:
 - **Object** to what we do on the basis of legitimate interest, or ask us to **restrict** it.
 - **Take your data elsewhere:** Download my data gives you a standard, machine-readable file.
 
-We answer within one month. It is free.
+We answer within one month. It is free. If we say no to something, we tell you why, and you can ask us to look at it again by answering that email.
+
+How we handle step counts as health data under US state laws is in our [health data policy](/health-data/).
 
 You can also complain to a data protection authority. In the Czech Republic that is the Úřad pro ochranu osobních údajů (ÚOOÚ), Pplk. Sochora 27, 170 00 Praha 7, [www.uoou.gov.cz](https://www.uoou.gov.cz). You can also go to the authority where you live. We would rather hear from you first, though, and try to fix it.
 
 ## Children
 
-Heel & Steel is for players aged **16 and over**. Before you make a hero, the game asks you to confirm that you are 16 or older. We keep only that you confirmed it, and when, to show that we asked (legal basis: our legal obligation to make sure consent comes from someone old enough, GDPR Article 6(1)(c) with Article 8). If you say you are younger, the game asks you to come back at 16 and remembers that on your iPhone only; a hero made before the check is deleted with its account. We do not knowingly keep data about anyone younger than 16; if you think someone under 16 is playing, write to us and we will delete the account. If you are a parent and have questions about your child's account, write to us.
+Heel & Steel is for players aged **16 and over**. Before you make a hero, the game asks you to confirm that you are 16 or older. We keep only that you confirmed it, and when, to show that we asked (legal basis: our legal obligation to make sure consent comes from someone old enough, GDPR Article 6(1)(c) with Article 8). If you say you are younger, the game asks you to come back at 16 and remembers that on your iPhone only; a hero made before the check is deleted with its account.
+
+In some places, such as Texas, the law says apps must use the app store's age check. There the game asks Apple instead, and Apple tells it only an age range, not your birthday. The game uses the range for this one check and does not keep it: we keep only that you passed, when, and that Apple confirmed it. If Apple says you are under 16, you cannot play, the game stops counting your steps, and your iPhone remembers that you were turned away. A hero you already had is deleted, with its account, the first time you open the game after 7 days, so there is time to correct a wrong birthday on your Apple account.
+
+We do not knowingly keep data about anyone younger than 16; if you think someone under 16 is playing, write to us and we will delete the account. If you are a parent and have questions about your child's account, write to us.
 
 ## Security
 

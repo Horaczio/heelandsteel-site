@@ -8,6 +8,7 @@ permalink: /
 A fantasy RPG for iPhone, played by walking.
 
 - [Privacy policy](/privacy/)
+- [Consumer health data privacy policy](/health-data/)
 - [Terms of use](/terms/)
 - [Chat rules](/chat-rules/)
 - [Support](/support/)

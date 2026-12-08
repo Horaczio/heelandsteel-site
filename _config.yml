@@ -5,9 +5,11 @@ theme: minima
 # The menu (without this, the home page shows up in it a second time).
 header_pages:
   - privacy.md
+  - health-data.md
   - terms.md
   - chat-rules.md
   - support.md
+  - security.md
   - legal.md
 include:
   - .well-known
