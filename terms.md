@@ -14,11 +14,11 @@ These terms are the agreement between you and the maker of Heel & Steel when you
 
 Heel & Steel is made by Albert Teiml, a sole trader in the Czech Republic (business details in the [legal notice](/legal/)), "we" in these terms. Contact: [support@heelandsteel.com](mailto:support@heelandsteel.com).
 
-The app itself is licensed to you under Apple's standard licence for App Store apps (the Licensed Application End User License Agreement). These terms add the rules of the game. Apple is not responsible for the game or for these terms.
+On an iPhone, the app itself is licensed to you under Apple's standard licence for App Store apps (the Licensed Application End User License Agreement). On Android, you get it through Google Play under Google Play's terms, and we give you a personal, non-transferable licence to use it for playing. These terms add the rules of the game. Neither Apple nor Google is responsible for the game or for these terms.
 
 ## 2. Who can play
 
-You must be **16 or older**. If you are under 18, make sure a parent or guardian is fine with you playing; anything you buy goes through their or your Apple account and Apple's rules. One account per person; your account is yours and may not be sold or given away.
+You must be **16 or older**. If you are under 18, make sure a parent or guardian is fine with you playing; anything you buy goes through their or your Apple or Google account and that store's rules. One account per person; your account is yours and may not be sold or given away.
 
 A guest hero (not saved with Apple or Google) lives only on its phone. If the phone is lost or the app is deleted, the hero cannot be recovered.
 

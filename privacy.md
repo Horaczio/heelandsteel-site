@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy policy
 
 **Heel & Steel: Walking RPG**
-Last updated: 2 December 2026
+Last updated: 25 December 2026
 
 This policy explains what Heel & Steel keeps about you, why, who else handles it, and what you can do about it.
 
@@ -19,7 +19,7 @@ Contact for anything about your data: [support@heelandsteel.com](mailto:support@
 ## The short version
 
 - The game needs an account, your hero, and your step counts. That is most of what we keep.
-- Steps come from Apple Health and your iPhone's motion sensor, **only with your clear OK**: the game asks before it reads a single step (and the iPhone asks too), and you can turn it off any time. Only the step count: we read nothing else from Apple Health, and we write nothing to it.
+- Steps come from your phone: Apple Health and the motion sensor on an iPhone, Health Connect and the step sensor on Android. **Only with your clear OK**: the game asks before it reads a single step (and the phone asks too), and you can turn it off any time. Only the step count: we read nothing else from Apple Health or Health Connect, and we write nothing to them.
 - No ads, no tracking, no selling or sharing data for marketing. Ever.
 - You can download everything we keep (Settings > Download my data) and delete your account (Settings > Delete my hero and account) at any time.
 
@@ -41,15 +41,16 @@ We do not keep the name Apple or Google might share. You never give us a passwor
 
 ### Your steps
 
-- **What:** the number of steps you walk, as counted by Apple Health (from every source: your iPhone, a watch, fitness apps; steps you type in by hand are left out) and by the iPhone's motion sensor. We keep: today's total, the steps on your current quest, your weekly total for your pub table, and the steps you have walked on quests in all.
-- **What we do not keep:** where you walked, your route, your location, your heart rate, or any other Apple Health data. The game never asks for your location.
+- **What:** the number of steps you walk, as counted by your phone. **On an iPhone:** Apple Health (from every source: your iPhone, a watch, fitness apps; steps you type in by hand are left out) and the motion sensor. **On Android:** Health Connect (from every app that shares steps with it, such as a watch's or a fitness app) and the phone's own step sensor, also through Google Play services, which counts steps on the phone for the game while it is closed. We keep: today's total, the steps on your current quest, your weekly total for your pub table, and the steps you have walked on quests in all.
+- **What we do not keep:** where you walked, your route, your location, your heart rate, or any other data from Apple Health or Health Connect. The game never asks for your location.
 - **Why:** steps are how the game is played. They complete quests, fill the brawl bank and count toward your table's weekly round. We also check that step counts are humanly possible, so nobody can cheat their way up the leaderboard.
-- **Legal basis:** your explicit consent (GDPR Article 6(1)(a) and Article 9(2)(a)). Step counts from Apple Health can count as health data, so we treat them that way: before the game reads any steps it shows a "Counting your steps" card, and it counts only after you tap I agree. We keep a record of your answer (which wording, when you agreed, and when you turned it off) for as long as your account exists, to show that we asked. We use step counts only as game numbers and never draw conclusions from them about your health or fitness.
-- **Your control:** turn step counting off at any time in the game: Settings > Step counting. The game then reads no more steps and we delete your weekly step totals from the server; your hero keeps what it earned (to delete everything, delete your account). Turning it off does not undo what was done before. The game is played by walking, so without step counting quests make no progress. You can also take back the iPhone's own permissions in Settings > Health > Data Access & Devices > Heel & Steel, and Settings > Privacy & Security > Motion & Fitness.
+- **Legal basis:** your explicit consent (GDPR Article 6(1)(a) and Article 9(2)(a)). Step counts can count as health data, so we treat them that way: before the game reads any steps it shows a "Counting your steps" card, and it counts only after you tap I agree. We keep a record of your answer (which wording, when you agreed, and when you turned it off) for as long as your account exists, to show that we asked. We use step counts only as game numbers and never draw conclusions from them about your health or fitness.
+- **Your control:** turn step counting off at any time in the game: Settings > Step counting. The game then reads no more steps and we delete your weekly step totals from the server; your hero keeps what it earned (to delete everything, delete your account). Turning it off does not undo what was done before. The game is played by walking, so without step counting quests make no progress. You can also take back the iPhone's own permissions in Settings > Health > Data Access & Devices > Heel & Steel, and Settings > Privacy & Security > Motion & Fitness. On Android: Health Connect > App permissions > Heel & Steel, and the phone's Settings > Apps > Heel & Steel > Permissions > Physical activity.
+- **With the game closed:** once you have agreed, the phone may also read your step count while the game is closed, to tell you a quest is done and to update the widget. On Android, Health Connect asks you about this separately, and you can say no.
 
-- **Live view:** when you start a walk with live view, the game runs an Apple Health workout session so it can follow your steps on the lock screen. The walk is not saved to Apple Health.
+- **Live view:** when you start a walk with live view, the game follows your steps on the lock screen. On an iPhone it runs an Apple Health workout session for that; the walk is not saved to Apple Health. On Android it shows a notification for as long as the walk runs, also after you close the game; swipe it away to end it.
 
-Apple Health data is never used for advertising or marketing, never sold, and never stored in iCloud.
+Data from Apple Health and Health Connect is never used for advertising or marketing, never sold, never used to judge credit or insurance, and never stored in iCloud or in a Google backup. Our use of what we receive from Health Connect follows the Health Connect Permissions policy, including its Limited Use requirements.
 
 ### Playing with others
 
@@ -67,19 +68,19 @@ Apple Health data is never used for advertising or marketing, never sold, and ne
 
 ### Crash and error reports
 
-- **What:** when the app crashes or runs into an error, or the game server does, a report is sent to our error tracking: what went wrong and where in the code, the app version, and for the app the iPhone model and iOS version. We do not add your account, your hero's name, your IP address or any Apple Health data to it.
+- **What:** when the app crashes or runs into an error, or the game server does, a report is sent to our error tracking: what went wrong and where in the code, the app version, and for the app the phone's model and system version. We do not add your account, your hero's name, your IP address or any Apple Health or Health Connect data to it.
 - **Why:** to find and fix bugs, ideally before you have to tell us about them.
 - **Legal basis:** legitimate interest (Article 6(1)(f)).
 
 ### Notifications
 
-- **What:** if you allow notifications, your phone's push address (made by Apple, passed on by Expo) and which notifications you switched on in Settings.
+- **What:** if you allow notifications, your phone's push address (made by Apple on an iPhone and by Google on Android, passed on by Expo) and which notifications you switched on in Settings.
 - **Why:** so the server can tell you about join requests, invitations, your table's weekly round and brawls, only the ones you switched on. Quest complete, brawl ready and "a new day" are sent by your phone itself and need nothing from the server.
-- **Legal basis:** contract (Article 6(1)(b)). Switch them off in Settings > Notifications, or for the whole game in the iPhone's Settings.
+- **Legal basis:** contract (Article 6(1)(b)). Switch them off in Settings > Notifications, or for the whole game in the phone's Settings.
 
 ### On your phone only
 
-Your settings, a copy of your game (so it works offline), which tips you have seen, and the numbers the home-screen widget shows (today's steps and your quest) are stored on your iPhone and never leave it, except the game copy, which is the same as on the server.
+Your settings, a copy of your game (so it works offline), which tips you have seen, and the numbers the home-screen widget shows (today's steps and your quest) are stored on your phone and never leave it, except the game copy, which is the same as on the server.
 
 ## What we do not do
 
@@ -94,7 +95,7 @@ We use a few companies to run the game. They handle data only on our instruction
 |---|---|---|
 | Supabase Inc. | The game server and database | Servers in Ireland (EU) |
 | Apple | The App Store, TestFlight, Sign in with Apple, notifications | Apple's own policy applies |
-| Google | Sign in with Google | Google's own policy applies |
+| Google | Google Play, Sign in with Google, and on Android notifications (Firebase Cloud Messaging) | Google's own policy applies |
 | Expo (650 Industries, Inc.) | Building the app, delivering app updates and passing on push notifications | United States |
 | GitHub, Inc. | Hosting this website | United States |
 | Better Stack, Inc. | Crash and error reports | United States |
@@ -129,9 +130,9 @@ You can also complain to a data protection authority. In the Czech Republic that
 
 ## Children
 
-Heel & Steel is for players aged **16 and over**. Before you make a hero, the game asks you to confirm that you are 16 or older. We keep only that you confirmed it, and when, to show that we asked (legal basis: our legal obligation to make sure consent comes from someone old enough, GDPR Article 6(1)(c) with Article 8). If you say you are younger, the game asks you to come back at 16 and remembers that on your iPhone only; a hero made before the check is deleted with its account.
+Heel & Steel is for players aged **16 and over**. Before you make a hero, the game asks you to confirm that you are 16 or older. We keep only that you confirmed it, and when, to show that we asked (legal basis: our legal obligation to make sure consent comes from someone old enough, GDPR Article 6(1)(c) with Article 8). If you say you are younger, the game asks you to come back at 16 and remembers that on your phone only; a hero made before the check is deleted with its account.
 
-In some places, such as Texas, the law says apps must use the app store's age check. There the game asks Apple instead, and Apple tells it only an age range, not your birthday. The game uses the range for this one check and does not keep it: we keep only that you passed, when, and that Apple confirmed it. If Apple says you are under 16, you cannot play, the game stops counting your steps, and your iPhone remembers that you were turned away. A hero you already had is deleted, with its account, the first time you open the game after 7 days, so there is time to correct a wrong birthday on your Apple account.
+In some places, such as Texas, the law says apps must use the app store's age check. There the game asks the store instead, Apple or Google Play, and the store tells it only an age range, not your birthday. The game uses the range for this one check and does not keep it: we keep only that you passed, when, and that the store confirmed it. If the store says you are under 16, you cannot play, the game stops counting your steps, and your phone remembers that you were turned away. A hero you already had is deleted, with its account, the first time you open the game after 7 days, so there is time to correct a wrong birthday on your Apple or Google account.
 
 We do not knowingly keep data about anyone younger than 16; if you think someone under 16 is playing, write to us and we will delete the account. If you are a parent and have questions about your child's account, write to us.
 

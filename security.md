@@ -29,7 +29,7 @@ Cheating, bugs that only affect game balance, and player behaviour in chat are n
 
 ## Support period
 
-Heel & Steel gets security updates until 31 December 2031. App fixes come as App Store updates; fixes on the game server apply to everyone at once. If the game ever closes before then, we will say so in the game and here well before it does.
+Heel & Steel gets security updates until 31 December 2031. App fixes come as App Store and Google Play updates; fixes on the game server apply to everyone at once. If the game ever closes before then, we will say so in the game and here well before it does.
 
 ## Fixed security problems
 

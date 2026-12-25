@@ -6,7 +6,7 @@ permalink: /health-data/
 # Consumer health data privacy policy
 
 **Heel & Steel: Walking RPG**
-Last updated: 2 December 2026
+Last updated: 25 December 2026
 
 ## What we collect, and why
 
@@ -16,8 +16,8 @@ We use your step counts only to run the game: they complete quests, fill the bra
 
 ## Where it comes from
 
-- Apple Health on your iPhone, which includes steps from your watch and fitness apps
-- Your iPhone's motion sensor
+- On an iPhone: Apple Health, which includes steps from your watch and fitness apps, and the motion sensor
+- On Android: Health Connect, which includes steps from the apps you let share with it, and the phone's own step sensor, also through Google Play services
 
 ## What we share, and with whom
 

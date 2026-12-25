@@ -5,7 +5,7 @@ permalink: /
 
 # Heel & Steel
 
-A fantasy RPG for iPhone, played by walking.
+A fantasy RPG for iPhone and Android, played by walking.
 
 - [Privacy policy](/privacy/)
 - [Consumer health data privacy policy](/health-data/)
